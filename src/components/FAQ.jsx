@@ -1,0 +1,83 @@
+"use client";
+
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { FiPlus } from "react-icons/fi";
+
+const faqs = [
+    {
+        question: "What is your development process?",
+        answer:
+            "My development process starts with understanding your business goals and requirements. I then move through research, architecture design, implementation, testing, and deployment. I follow agile practices to keep you involved at every stage.",
+    },
+    {
+        question: "What is your typical turnaround time?",
+        answer:
+            "Project timelines vary depending on scope and complexity. A typical web application takes 2-4 weeks, while larger enterprise solutions may take 6-12 weeks. I always provide a detailed timeline during our initial discussion.",
+    },
+    {
+        question: "Do you offer ongoing support after launch?",
+        answer:
+            "Yes, I offer post-launch support that includes bug fixes, performance monitoring, feature enhancements, and maintenance. I believe in building long-term relationships and ensuring your product continues to perform at its best.",
+    },
+    {
+        question: "What technologies do you work with?",
+        answer:
+            "I work with modern technologies including React, Next.js, JavaScript, Python, Java, SQL, and various frameworks. I also have experience with machine learning, data science, and API integrations.",
+    },
+    {
+        question: "What is your educational background?",
+        answer:
+            "I hold a B.Tech in Computer Science and Engineering from Roorkee Institute of Technology (2020-2024). I also have multiple certifications from Infosys Springboard, Microsoft, IIT Bombay, Udemy, and Coursera.",
+    },
+];
+
+export default function FAQ() {
+    const [openIndex, setOpenIndex] = useState(null);
+
+    const toggleFAQ = (index) => {
+        setOpenIndex(openIndex === index ? null : index);
+    };
+
+    return (
+        <section className="section" id="faq">
+            <div className="section-header">
+                <p className="section-label">FAQ</p>
+                <h2 className="section-title">
+                    Frequently Asked <span className="accent">Questions</span>
+                </h2>
+            </div>
+
+            <div className="faq-list">
+                {faqs.map((faq, i) => (
+                    <motion.div
+                        className={`faq-item ${openIndex === i ? "open" : ""}`}
+                        key={i}
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.4, delay: i * 0.05 }}
+                    >
+                        <button className="faq-question" onClick={() => toggleFAQ(i)}>
+                            <span>{faq.question}</span>
+                            <FiPlus size={18} />
+                        </button>
+                        <AnimatePresence>
+                            {openIndex === i && (
+                                <motion.div
+                                    initial={{ height: 0, opacity: 0 }}
+                                    animate={{ height: "auto", opacity: 1 }}
+                                    exit={{ height: 0, opacity: 0 }}
+                                    transition={{ duration: 0.3, ease: "easeInOut" }}
+                                    style={{ overflow: "hidden" }}
+                                >
+                                    <p className="faq-answer">{faq.answer}</p>
+                                </motion.div>
+                            )}
+                        </AnimatePresence>
+                    </motion.div>
+                ))}
+            </div>
+        </section>
+    );
+}
