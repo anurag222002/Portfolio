@@ -12,22 +12,24 @@ export default function Sidebar() {
     return (
         <aside className="sidebar-wrapper">
             <div className="sidebar">
-                {/* Profile Image */}
-                <div
-                    className="sidebar-profile-img"
-                    style={{
-                        background:
-                            "linear-gradient(135deg, #8C52FF 0%, #5B2FA0 50%, #3D1F6D 100%)",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontSize: "2.5rem",
-                        fontWeight: "800",
-                        color: "rgba(255,255,255,0.9)",
-                        letterSpacing: "-0.02em",
-                    }}
-                >
-                    AG
+                {/* Profile Image — large like the reference */}
+                <div className="sidebar-profile-img-wrapper">
+                    <div
+                        className="sidebar-profile-img"
+                        style={{
+                            background:
+                                "linear-gradient(135deg, #8C52FF 0%, #5B2FA0 50%, #3D1F6D 100%)",
+                            display: "flex",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            fontSize: "3rem",
+                            fontWeight: "800",
+                            color: "rgba(255,255,255,0.9)",
+                            letterSpacing: "-0.02em",
+                        }}
+                    >
+                        AG
+                    </div>
                 </div>
 
                 {/* Name & Title */}
@@ -39,8 +41,6 @@ export default function Sidebar() {
                     <FiMapPin />
                     <span>Chandigarh, India</span>
                 </div>
-
-                <div className="sidebar-divider" />
 
                 {/* Social Icons */}
                 <div className="sidebar-socials">
@@ -58,10 +58,8 @@ export default function Sidebar() {
                     </a>
                 </div>
 
-                <div className="sidebar-divider" />
-
                 {/* CTA */}
-                <a href="#contact" className="btn-primary">
+                <a href="mailto:anuraggupta0990@gmail.com" className="btn-primary">
                     Let&apos;s Talk
                 </a>
             </div>

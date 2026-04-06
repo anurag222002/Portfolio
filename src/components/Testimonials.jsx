@@ -5,41 +5,41 @@ import { FiStar } from "react-icons/fi";
 
 const testimonials = [
     {
-        name: "Sarah Mitchell",
-        role: "CEO, TechStart",
+        name: "Anubhav Chugha",
+        role: "CEO, Empliance",
         quote:
             "Anurag delivered an outstanding product that exceeded our expectations. His attention to detail and creative problem-solving made the entire process seamless.",
         rating: 5,
-        initials: "SM",
+        initials: "AC",
         color: "#8C52FF",
     },
     {
-        name: "David Chen",
-        role: "Product Manager, InnovateCo",
+        name: "Meet Upadhay",
+        role: "Manager, Empliance",
         quote:
             "Working with Anurag was a game-changer for our startup. He understood our vision immediately and translated it into a beautiful, functional application.",
         rating: 5,
-        initials: "DC",
+        initials: "MU",
         color: "#FF6B6B",
     },
     {
-        name: "Emily Rodriguez",
-        role: "Founder, DesignHub",
+        name: "Abhishek Kumar",
+        role: "Founder, Samvida Law",
         quote:
             "The level of professionalism and expertise Anurag brings to every project is remarkable. He consistently delivers work that sets new standards.",
         rating: 5,
-        initials: "ER",
+        initials: "AK",
         color: "#52FFB8",
     },
     {
-        name: "Michael Park",
-        role: "CTO, CloudSync",
+        name: "Koushik Dey",
+        role: "CEO, Dey Communication",
         quote:
-            "Anurag's technical expertise combined with his problem-solving mindset makes him a rare find. Our product's performance improved dramatically after his contributions.",
+            "Anurag's technical skills and innovative approach made him an invaluable asset to our team. His ability to deliver high-quality solutions under tight deadlines is truly impressive.",
         rating: 5,
-        initials: "MP",
-        color: "#FFB852",
-    },
+        initials: "KD",
+        color: "#FFD700",
+    }
 ];
 
 const container = {
