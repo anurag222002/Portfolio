@@ -41,9 +41,6 @@ export default function Sidebar() {
                     <a href="https://github.com/anurag222002" target="_blank" rel="noopener noreferrer" className="sidebar-social-icon" title="GitHub">
                         <FiGithub />
                     </a>
-                    <a href="https://anurag222002.github.io/My-Portfolio/" target="_blank" rel="noopener noreferrer" className="sidebar-social-icon" title="Portfolio">
-                        <FiGlobe />
-                    </a>
                     <a href="mailto:anuraggupta0990@gmail.com" className="sidebar-social-icon" title="Email">
                         <FiMail />
                     </a>

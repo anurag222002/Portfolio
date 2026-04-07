@@ -5,8 +5,8 @@ import { FiStar } from "react-icons/fi";
 
 const testimonials = [
     {
-        name: "Anubhav Chugha",
-        role: "Director, Empliance",
+        name: "Anubhav C***",
+        role: "Director, E***ance",
         quote:
             "Anurag delivered an outstanding product that exceeded our expectations. His attention to detail and creative problem-solving made the entire process seamless.",
         rating: 5,
@@ -14,8 +14,8 @@ const testimonials = [
         color: "#8C52FF",
     },
     {
-        name: "Santosh Kumar Das",
-        role: "Manager, CN Infoline",
+        name: "Santosh D***",
+        role: "Manager, C*** Infoline",
         quote:
             "Working with Anurag was a game-changer for our startup. He understood our vision immediately and translated it into a beautiful, functional application.",
         rating: 5,
@@ -23,8 +23,8 @@ const testimonials = [
         color: "#FF6B6B",
     },
     {
-        name: "Abhishek Kumar",
-        role: "Founder, Samvida Law",
+        name: "Akhilesh K***",
+        role: "Founder, S*** Law",
         quote:
             "The level of professionalism and expertise Anurag brings to every project is remarkable. He consistently delivers work that sets new standards.",
         rating: 5,
@@ -32,8 +32,8 @@ const testimonials = [
         color: "#52FFB8",
     },
     {
-        name: "Koushik Dey",
-        role: "CEO, Dey Communication",
+        name: "Koushik D***",
+        role: "CEO, D*** Communication",
         quote:
             "Anurag's technical skills and innovative approach made him an invaluable asset to our team. His ability to deliver high-quality solutions under tight deadlines is truly impressive.",
         rating: 5,
