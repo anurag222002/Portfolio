@@ -86,9 +86,9 @@ export default function Blog() {
                         <div className="blog-card-content">
                             <p className="blog-card-date">{post.date}</p>
                             <h3 className="blog-card-title">{post.title}</h3>
-                            <a href={post.link} target="_blank" rel="noopener noreferrer" className="blog-card-link">
+                            {/* <a href={post.link} target="_blank" rel="noopener noreferrer" className="blog-card-link">
                                 View Certificate <FiArrowRight />
-                            </a>
+                            </a> */}
                         </div>
                     </motion.div>
                 ))}
