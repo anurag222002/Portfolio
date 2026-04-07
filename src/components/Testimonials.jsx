@@ -5,15 +5,6 @@ import { FiStar } from "react-icons/fi";
 
 const testimonials = [
     {
-        name: "Anubhav C***",
-        role: "Director, E***ance",
-        quote:
-            "Anurag delivered an outstanding product that exceeded our expectations. His attention to detail and creative problem-solving made the entire process seamless.",
-        rating: 5,
-        initials: "AC",
-        color: "#8C52FF",
-    },
-    {
         name: "Santosh D***",
         role: "Manager, C*** Infoline",
         quote:
@@ -39,7 +30,16 @@ const testimonials = [
         rating: 5,
         initials: "KD",
         color: "#FFD700",
-    }
+    },
+    {
+        name: "Anubhav C***",
+        role: "Director, E***ance",
+        quote:
+            "Anurag delivered an outstanding product that exceeded our expectations. His attention to detail and creative problem-solving made the entire process seamless.",
+        rating: 5,
+        initials: "AC",
+        color: "#8C52FF",
+    },
 ];
 
 const container = {
