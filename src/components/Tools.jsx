@@ -42,9 +42,9 @@ const tools = [
         icon: FiTerminal,
     },
     {
-        name: "SQL",
-        description: "Database design, queries & data management",
-        icon: FiDatabase,
+        name: "React Native",
+        description: "Cross-platform mobile development framework",
+        icon: FiGlobe,
     },
     {
         name: "MongoDB",

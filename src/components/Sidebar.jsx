@@ -14,21 +14,12 @@ export default function Sidebar() {
             <div className="sidebar">
                 {/* Profile Image — large like the reference */}
                 <div className="sidebar-profile-img-wrapper">
-                    <div
-                        className="sidebar-profile-img"
-                        style={{
-                            background:
-                                "linear-gradient(135deg, #8C52FF 0%, #5B2FA0 50%, #3D1F6D 100%)",
-                            display: "flex",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            fontSize: "3rem",
-                            fontWeight: "800",
-                            color: "rgba(255,255,255,0.9)",
-                            letterSpacing: "-0.02em",
-                        }}
-                    >
-                        AG
+                    <div className="sidebar-profile-glow"></div>
+                    <div className="sidebar-profile-img">
+                        <img 
+                            src="/projects/profile.png" 
+                            alt="Anurag Gupta" 
+                        />
                     </div>
                 </div>
 

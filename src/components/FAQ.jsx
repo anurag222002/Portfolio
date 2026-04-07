@@ -21,14 +21,14 @@ const faqs = [
             "Yes, I offer post-launch support that includes bug fixes, performance monitoring, feature enhancements, and maintenance. I believe in building long-term relationships and ensuring your product continues to perform at its best.",
     },
     {
-        question: "What technologies do you work with?",
+        question: "How do you manage deadlines and project delivery?",
         answer:
-            "I work with modern technologies including React, Next.js, JavaScript, Python, Java, SQL, and various frameworks. I also have experience with machine learning, data science, and API integrations.",
+            "I break projects into manageable milestones and follow a structured workflow. This helps me track progress effectively, meet deadlines, and deliver high-quality results on time without compromising quality.",
     },
     {
-        question: "What is your educational background?",
+        question: "How do you handle project communication and updates?",
         answer:
-            "I hold a B.Tech in Computer Science and Engineering from Roorkee Institute of Technology (2020-2024). I also have multiple certifications from Infosys Springboard, Microsoft, IIT Bombay, Udemy, and Coursera.",
+            "I maintain clear and consistent communication throughout the project. I provide regular updates, share progress, and stay available for discussions to ensure transparency and alignment at every stage.",
     },
 ];
 

@@ -20,7 +20,7 @@ export default function CTA() {
                 Have a project in mind? Let&apos;s work together to create something
                 extraordinary.
             </p>
-            <a href="mailto:anuraggupta@example.com" className="btn-primary">
+            <a href="mailto:anuraggupta0990@gmail.com" className="btn-primary">
                 <FiMail />
                 Get in Touch
             </a>
