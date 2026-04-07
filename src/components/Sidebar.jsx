@@ -17,7 +17,7 @@ export default function Sidebar() {
                     <div className="sidebar-profile-glow"></div>
                     <div className="sidebar-profile-img">
                         <img
-                            src="projects/profile.png"
+                            src="/projects/Profile.png"
                             alt="Anurag Gupta"
                         />
                     </div>
